@@ -1,1 +1,3 @@
-# Actsemana8js
+Johan Stiven Sinisterra
+johanstivensinisterra@gmail.com
+407388
